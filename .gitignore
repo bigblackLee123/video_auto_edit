@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+assets/temp/*
+!assets/temp/.gitkeep
+
+# Output files
+output/*
+!output/.gitkeep
+
+# Input files (optional, remove if you want to track input files)
+input/*
+!input/.gitkeep
+
+# Configuration files with sensitive data
+config/local_config.json
+config/production_config.json
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# FFmpeg
+ffmpeg.exe
+ffprobe.exe
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.m4v
+*.3gp
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tga
+*.gif
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+
+# Backup files
+*.bak
+*.backup
+
+# Windows batch files (remove if needed)
+# *.bat
+
+# Large texture files
+assets/textures/*.jpg
+assets/textures/*.png
+assets/textures/*.bmp
